@@ -1,0 +1,34 @@
+{
+ "video": "delete-not-forgotten",
+ "script": [
+  "Delete your upload, and an AI company can still keep what its model already learned from it.",
+  "Higgsfield, the AI video platform, updated its privacy policy on July twenty sixth.",
+  "Here is what it says.",
+  "One. Your uploads, prompts, and outputs can be used to train its AI models.",
+  "Two. Content already used in training cannot feasibly be removed from trained models.",
+  "Three. Deleted content can stay on its servers for thirty days, and in backups after that.",
+  "So before you upload, [read](/ɹˈid/) the training and deletion section.",
+  "Never upload private or client files.",
+  "This video has no affiliate link.",
+  "Follow for AI tools, checked."
+ ],
+ "sources": [
+  [
+   "policy last updated July 26, 2026",
+   "https://higgsfield.ai/privacy-policy, read 2026-10-22"
+  ],
+  [
+   "uploads, prompts, inputs and outputs used to train models",
+   "same policy, read 2026-10-22"
+  ],
+  [
+   "already-trained content cannot feasibly be removed",
+   "same policy, read 2026-10-22"
+  ],
+  [
+   "deleted content may remain on active servers 30 days, may be held in backups after",
+   "same policy §5.9, read 2026-10-22, rechecked 2026-10-31"
+  ]
+ ],
+ "privacy": "Your uploads, prompts, and outputs can be used to train its AI models."
+}

@@ -1,0 +1,52 @@
+{
+ "video": "unlimited-29-dialogue",
+ "script": [
+  "clicky: Look! An ad says an AI avatar replaces a five hundred dollar editor. Twenty-nine bucks a month! Unlimited! Can I click it?",
+  "lens: Before you click. Let's read the pricing page.",
+  "clicky: [sigh] Pricing pages are where fun goes to die.",
+  "lens: The twenty-nine dollar plan gives you six hundred credits a month. Not unlimited.",
+  "clicky: Six hundred sounds like a lot!",
+  "lens: Their best avatar costs thirty-one credits a minute. That's about nineteen minutes a month.",
+  "clicky: Nineteen minutes? I talk longer than that to my plants. [laugh]",
+  "lens: And when the credits run out on this plan, you can't buy more. You upgrade.",
+  "clicky: Okay, but the video is mine, right?",
+  "lens: On paid plans, you own it. But their terms also let them train their AI on what you upload.",
+  "clicky: Wait. My uploads teach their AI?",
+  "lens: Their safety page says you can opt out. Do that before you upload.",
+  "lens: So it's good for short avatar videos. Not unlimited, and not a full editor.",
+  "lens: Prices checked on October thirty-first.",
+  "clicky: So now I can click?",
+  "lens: Now you can count your minutes first. [chuckle]"
+ ],
+ "sources": [
+  [
+   "the ad: a $500 editor vs $29 a month",
+   "HeyGen ad on Facebook (screenshot); the $500 'invoice' is the seller's claim, not checked"
+  ],
+  [
+   "Creator plan: $29 a month, 600 credits, not unlimited",
+   "heygen.com/pricing, read 2026-10-31"
+  ],
+  [
+   "best avatar (Avatar IV, video look) 31 credits a minute, about 19 minutes a month",
+   "help.heygen.com 'How to use credits', read 2026-10-31; 600/31 = 19.4"
+  ],
+  [
+   "on Creator you cannot buy more credits, only upgrade",
+   "help.heygen.com credit-based plans, read 2026-10-31"
+  ],
+  [
+   "on paid plans you own the output",
+   "heygen.com/terms (Last Updated 2026-10-16)"
+  ],
+  [
+   "their terms let them train their AI on what you upload",
+   "heygen.com/terms §3 license incl. 'to train or otherwise improve ... our artificial intelligence and machine learning models'"
+  ],
+  [
+   "their safety page says you can opt out",
+   "heygen.com/trust-and-safety ('Non-enterprise customers may be used to train', opt-out via privacy page); the opt-out steps were not checked"
+  ]
+ ],
+ "privacy": "their terms also let them train their AI on what you upload"
+}

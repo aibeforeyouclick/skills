@@ -1,0 +1,4 @@
+{"type":"object","required":["slug","form","idea","style","scenes"],"properties":{
+"slug":{"type":"string"},"form":{"type":"string"},"idea":{"type":"string"},"style":{"type":"string"},
+"scenes":{"type":"array","items":{"type":"object","required":["id","vo","still","motion"],"properties":{
+"id":{"type":"string"},"vo":{"type":"string"},"still":{"type":"string"},"motion":{"type":"string"}}}}}}

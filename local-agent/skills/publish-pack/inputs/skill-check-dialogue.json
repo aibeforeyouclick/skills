@@ -1,0 +1,44 @@
+{
+ "video": "skill-check-dialogue",
+ "script": [
+  "clicky: Ooh! A free skill that writes all my emails! Can I click it?",
+  "lens: Before you click. We scan it.",
+  "clicky: Scan it? It's a text file. What's it gonna do, bite me? [laugh]",
+  "lens: A skill is instructions for your AI. And one line can hide in a comment you never see.",
+  "clicky: A secret comment? That's so rude.",
+  "lens: NVIDIA studied thirty-one thousand skills. About one in twenty looked malicious.",
+  "clicky: One in twenty? I click like fifty a day!",
+  "lens: So we ran NVIDIA's free scanner, SkillSpector, on all twenty-four of ours.",
+  "clicky: And? Are we doomed?",
+  "lens: [sigh] Five said do not install. We [read](/ɹˈɛd/) every finding by hand. All false alarms.",
+  "clicky: So the scanner was wrong?",
+  "lens: The score is a smoke alarm. You still check the kitchen.",
+  "lens: The scan ran on our computer, with the network blocked.",
+  "clicky: So now I can click?",
+  "lens: Now you can [read](/ɹˈid/) it first. [chuckle]"
+ ],
+ "sources": [
+  [
+   "about one in twenty of 31,132 skills looked malicious",
+   "NVIDIA/SkillSpector README (5.2% likely malicious intent of 31,132 skills), verified 2026-10-12"
+  ],
+  [
+   "SkillSpector is NVIDIA's free scanner",
+   "github.com/NVIDIA/SkillSpector, Apache-2.0, tag v2.13.2"
+  ],
+  [
+   "24 of our skills scanned, 5 'do not install', all false alarms on reading",
+   "our own scan 2026-10-31, every HIGH finding read by path:line"
+  ],
+  [
+   "the scan ran locally with the network blocked",
+   "--no-llm, HTTPS_PROXY to a closed port, OSV request refused"
+  ],
+  [
+   "a hidden instruction can sit in a comment",
+   "SkillSpector pattern P2 'Hidden Instructions' (README); example drawn by us, not a real skill"
+  ]
+ ],
+ "privacy": "The scan ran on our computer, with the network blocked",
+ "we_tested": true
+}

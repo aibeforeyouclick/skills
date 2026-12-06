@@ -1,0 +1,3 @@
+{"type":"object","required":["youtube_title","youtube_description","instagram_caption","facebook_caption","hashtags","pinned_question","cover_words"],"properties":{
+"youtube_title":{"type":"string"},"youtube_description":{"type":"string"},"instagram_caption":{"type":"string"},"facebook_caption":{"type":"string"},
+"hashtags":{"type":"array","items":{"type":"string"}},"pinned_question":{"type":"string"},"cover_words":{"type":"string"}}}

@@ -1,0 +1,36 @@
+{
+ "video": "kokoro-free-voice",
+ "script": [
+  "The voice you're hearing right now cost zero dollars.",
+  "And it runs on a normal computer.",
+  "It's called Kokoro.",
+  "An open source voice model with just eighty two million parameters.",
+  "Three reasons it's perfect for faceless videos.",
+  "One. It's free, under the Apache license.",
+  "Two. No API key. It runs on your CPU.",
+  "Three. It times every word, so captions sync automatically.",
+  "After a one time download, it runs offline, so your text stays on your computer.",
+  "Want the full setup?",
+  "Follow for part two."
+ ],
+ "sources": [
+  [
+   "license Apache-2.0",
+   "GitHub API, hexgrad/kokoro, 2026-10-21"
+  ],
+  [
+   "82M parameters",
+   "model id hexgrad/Kokoro-82M"
+  ],
+  [
+   "CPU, no API key, word timing",
+   "verified locally, 2026-10-21 (torch 2.14.1+cpu)"
+  ],
+  [
+   "runs offline after download",
+   "verified locally 2026-10-21 with HF_HUB_OFFLINE=1"
+  ]
+ ],
+ "privacy": "After a one time download, it runs offline, so your text stays on your computer.",
+ "we_tested": true
+}
